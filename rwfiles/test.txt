@@ -1,0 +1,2 @@
+Opening and closing using with.
+With creates a context manager that manages resources.
